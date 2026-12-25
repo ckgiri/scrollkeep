@@ -1,0 +1,46 @@
+{
+  "name": "scrollkeep",
+  "version": "1.0.0",
+  "description": "Return people to the same item in a \"load more\" or infinite list after they press Back.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "keywords": [
+    "scroll",
+    "scroll-restoration",
+    "scroll-position",
+    "infinite-scroll",
+    "load-more",
+    "back-button",
+    "history",
+    "react",
+    "nextjs"
+  ],
+  "author": "CK Giri (https://github.com/ckgiri)",
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/scrollkeep.git"
+  },
+  "homepage": "https://github.com/ckgiri/scrollkeep#readme",
+  "bugs": {
+    "url": "https://github.com/ckgiri/scrollkeep/issues"
+  }
+}
